@@ -1,4 +1,3 @@
-# API Versions
 API | Version | Supported
 ----|---------|-----------
 champion | v3 | v3
