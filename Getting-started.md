@@ -1,5 +1,3 @@
-# Getting started
-
 To install Riot-Observer:
 
 ``
