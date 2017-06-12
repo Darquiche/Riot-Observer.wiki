@@ -1,5 +1,3 @@
-# Usage
-
 All methods return dictionaries representing the json objects described
 by the official [Riot API](https://developer.riotgames.com/api-methods/). Any error (e.g. 404) that are known to the
 service are returned as custom objects (error_404, error_500, ...),
