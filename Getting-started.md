@@ -1,3 +1,5 @@
+# Install
+
 To install Riot-Observer:
 
 ``
