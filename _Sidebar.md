@@ -1,0 +1,15 @@
+## API Reference
+* [Champion API](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#champion-api)
+  * [Get all champions](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-all-champions)
+  * [Get a champion](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-a-champion)
+* [Spectator API](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#spectator-api)
+  * [Get current game](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-current-game)
+  * [Get featured games](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-featured-games)
+* [Match API](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#match-api)
+  * [Get match](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-match)
+  * [Get matchlist](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-matchlist)
+  * [Get recent matchlist](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-recent-matchlist)
+  * [Get match timeline](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-match-timeline)
+  * [Get match with tournament code](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-match-with-tournament-code)
+  * [Get match with tournament code and match id](https://github.com/Darquiche/Riot-Observer/wiki/API-Reference#get-match-with-tournament-code-and-match-id)
+
